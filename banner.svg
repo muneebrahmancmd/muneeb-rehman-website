@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640">
+  <rect width="1280" height="640" fill="#0c0a09"/>
+  <circle cx="1120" cy="90" r="260" fill="#ff5a1f" opacity="0.28"/>
+  <circle cx="120" cy="580" r="200" fill="#7a2c0e" opacity="0.35"/>
+  <text x="80" y="150" font-family="Arial, sans-serif" font-size="30" letter-spacing="8" fill="#ffb347">CREATIVE DEVELOPER · PAKISTAN</text>
+  <text x="76" y="300" font-family="Arial, sans-serif" font-size="128" font-weight="bold" fill="#f5efe8">MUNEEB</text>
+  <text x="76" y="430" font-family="Arial, sans-serif" font-size="128" font-weight="bold" fill="none" stroke="#f5efe8" stroke-width="2">REHMAN</text>
+  <text x="80" y="520" font-family="Arial, sans-serif" font-size="34" fill="#b8a99b">Websites · AI tools · Cinematic video</text>
+  <rect x="80" y="552" width="120" height="8" rx="4" fill="#ff5a1f"/>
+</svg>
